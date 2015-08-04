@@ -23,7 +23,7 @@ This is the prototype, we like to keep it simple. Please comment, pray and/or co
 Suggest procedure:
 1. Read and understand the source clause in English.
 2. Have the Chinese translation in your mind.
-3. Open translate.google.com or sth similar.
+3. Open translate.google.com or sth similar. Cut and paste the English clause, and translated it into Simplified Chinese or Traditional Chinese with the Pinyin symbol.
 4. Fix the google translation.
 6.  Copy the Chinese text. Paste in the box.
 7.  Copy the PinYin. Paste under the pasted Chinese.
