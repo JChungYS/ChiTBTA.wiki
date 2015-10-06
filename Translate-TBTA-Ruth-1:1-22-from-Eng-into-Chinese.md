@@ -6,6 +6,8 @@ paidion@gmail.com
 
 Thanks,
 Jeremiah
+
+
 ------
 
 Ruth 1:1 A man named Elimelech lived in Israel. Elimelech's wife's name was Naomi. When judges ruled Israel, Elimelech and Naomi lived there.
