@@ -8,6 +8,14 @@ Thanks,
 Jeremiah
 
 
+ 這是聖經經文啊！為什麼要翻譯? 好問題！TBTA 是以人工智能翻譯協助翻譯聖經的項目。讓電腦學人的翻譯，然後用人工智能去翻譯。
+人工智能翻譯出來的聖經，要與人翻譯的比較，然后然后修正。
+
+ How? 要接近TBTA的結構，用比較意譯的譯本與TBTA英文參照一下，轉貼后再修訂也可以。還有，我們也要靠慮大陸、臺灣、香港、海外華人中文風格，所以不同地區的兄姊的參與很重要。
+
+
+
+
 ------
 
 Ruth 1:1 A man named Elimelech lived in Israel. Elimelech's wife's name was Naomi. When judges ruled Israel, Elimelech and Naomi lived there.
