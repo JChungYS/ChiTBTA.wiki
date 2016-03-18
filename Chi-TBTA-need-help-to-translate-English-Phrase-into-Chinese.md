@@ -5,9 +5,13 @@ Stephen.Beale@TheBibleTranslatorsAssistant.org
 I'm ready to start working on Chinese again.  If you have someone in mind who could help me, would you pass this email on to him or her.  Let me know if there are questions.  For simple vocabulary words, you can just tell me the word without a sentence.  Please make sure you include the pinyin and the character(s). For sentences, I need something like this:
 
 老虎 爬   山
+
 Lǎo hǔ  pá      shān
+
 tiger      climb mountain
+
 So I need the Chinese characters, the pinyin, and then a word-for-word english translation.
+
 
 The words and sentences below will allow me to translate about 95% of the book of Ruth (and will also be used in a lot of other books of the Bible too).
 
